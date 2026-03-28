@@ -1,0 +1,216 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://kit.fontawesome.com/5396f3f4cc.js" crossorigin="anonymous"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Noto+Sans+Mongolian&display=swap"
+        rel="stylesheet">
+    <style>
+        .navbar-bg {
+            background-color: #525252;
+        }
+
+        .thumb-active {
+            border: 2px solid #525252;
+        }
+
+        .size-btn {
+            border: 1px solid #d1d5db;
+            padding: 6px 16px;
+            border-radius: 6px;
+            font-size: 13px;
+            cursor: pointer;
+            background: white;
+        }
+
+        .size-btn.active {
+            background-color: #525252;
+            color: white;
+            border-color: #525252;
+        }
+
+        .size-btn:hover:not(.active) {
+            border-color: #525252;
+        }
+    </style>
+</head>
+
+<body class="text-gray-800 bg-white">
+
+    <header class="w-full bg-white border-b-2 border-gray-100">
+        <div class="max-w-5xl mx-auto flex text-xs justify-between items-center px-6 py-2">
+            <span class="font-semibold tracking-widest uppercase">THE MONGOLZ SHOP</span>
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-truck text-sm"></i>
+                <span class="tracking-wide uppercase">Захиалгын явц</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="w-full bg-white border-b border-gray-200">
+        <div class="max-w-5xl mx-auto flex items-center justify-between px-8 py-4">
+            <a href="./index.html"><img class="h-14 w-auto" src="./assets/logo.png" alt="The Mongolz"></a>
+            <div class="flex items-center gap-3">
+                <img src="./assets/phone-calling-svgrepo-com.svg" alt="" class="w-9 h-9">
+                <div>
+                    <span class="block font-bold text-lg text-[#140f01]">72444181</span>
+                    <p class="text-xs text-gray-500">Ажлын өдөр 09:00-18:00</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="w-full navbar-bg sticky top-0 z-50 shadow-md">
+        <div class="max-w-5xl mx-auto flex items-center justify-between px-8 py-3">
+            <div class="flex items-center gap-6">
+                <i class="fa-solid fa-bars text-white text-lg cursor-pointer"></i>
+                <div class="flex gap-6">
+                    <a href=""
+                        class="text-white text-sm font-semibold tracking-widest uppercase hover:text-[#c9a84c] transition-colors">БҮХ
+                        БАРАА</a>
+                    <a href=""
+                        class="text-white text-sm font-semibold tracking-widest uppercase hover:text-[#c9a84c] transition-colors">НИЙТЛЭЛҮҮД</a>
+                </div>
+            </div>
+            <i
+                class="fa-solid fa-magnifying-glass text-white text-lg cursor-pointer hover:text-[#c9a84c] transition-colors"></i>
+        </div>
+    </div>
+
+
+    <div class="max-w-5xl mx-auto bg-white px-8 py-10">
+        <div class="flex flex-col md:flex-row gap-10">
+
+            <div class="flex flex-col gap-4 md:w-1/2">
+
+                <div class="flex items-center justify-center bg-white rounded-xl overflow-hidden"
+                    style="min-height: 340px;">
+                    <img id="main-img" src="./assets/jersey1.png" alt="Jersey" class="max-h-80 w-auto object-contain">
+                </div>
+
+                <div class="flex gap-3">
+                    <div class="thumb-active rounded-xl overflow-hidden cursor-pointer w-20 h-20 flex items-center justify-center bg-gray-50 p-1"
+                        onclick="setImg(this, './assets/jersey1.png')">
+                        <img src="./assets/jersey1.png" class="w-full h-full object-contain">
+                    </div>
+                    <div class="border border-gray-200 rounded-xl overflow-hidden cursor-pointer w-20 h-20 flex items-center justify-center bg-gray-50 p-1 hover:border-gray-400 transition-colors"
+                        onclick="setImg(this, './assets/jersey2.png')">
+                        <img src="./assets/jersey2.png" class="w-full h-full object-contain">
+                    </div>
+                    <div class="border border-gray-200 rounded-xl overflow-hidden cursor-pointer w-20 h-20 flex items-center justify-center bg-gray-50 p-1 hover:border-gray-400 transition-colors"
+                        onclick="setImg(this, './assets/jersey1.png')">
+                        <img src="./assets/jersey1.png" class="w-full h-full object-contain"
+                            style="filter: grayscale(0.3)">
+                    </div>
+                    <div class="border border-gray-200 rounded-xl overflow-hidden cursor-pointer w-20 h-20 flex items-center justify-center bg-gray-100 p-1 hover:border-gray-400 transition-colors"
+                        onclick="setImg(this, './assets/jersey2.png')">
+                        <img src="./assets/jersey2.png" class="w-full h-full object-contain opacity-70">
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="md:w-1/2 flex flex-col gap-4">
+                <h1 class="text-2xl font-bold text-gray-900 leading-snug">The Mongolz - Dark horse</h1>
+                <p class="text-2xl font-bold text-gray-900">120'000₮</p>
+
+                <div>
+                    <p class="font-bold text-sm text-gray-800 mb-1">Dark horse Jersey: A Symbol of Transformation and
+                        Renewal</p>
+                    <p class="text-sm text-gray-600 leading-relaxed">The Dark horse Jersey draws inspiration from
+                        mythological serpent, revered across ancient cultures as symbols of transformation and
+                        rejuvenation. Representing growth and renewal, this jersey embodies The MongolZ's commitment to
+                        excellence as they proudly defend the honor of Asian CS on the global stage.</p>
+                </div>
+
+                <div>
+                    <p class="font-bold text-sm text-gray-800 mb-2">Product Features:</p>
+                    <ul class="text-sm text-gray-600 space-y-1.5 list-none">
+                        <li><span class="font-bold text-gray-800">• Premium Material:</span> Made from 100%
+                            esports-grade polyester, ensuring optimal performance and all-day comfort.</li>
+                        <li><span class="font-bold text-gray-800">• Durable Design:</span> Fully sublimated graphics
+                            that will never crack or peel, maintaining a polished and professional look.</li>
+                        <li><span class="font-bold text-gray-800">• Personalized Touch:</span> Customizable gamertag on
+                            the back.<br>
+                            <span class="text-gray-400 italic text-xs">(Please include your gamertag during checkout.
+                                Jerseys without a gamertag will be shipped blank.)</span>
+                        </li>
+                        <li><span class="font-bold text-gray-800">• Official Branding:</span> Includes sponsor logos for
+                            a complete, authentic team look.</li>
+                        <li><span class="font-bold text-gray-800">• Fit Recommendation:</span> Designed with a tailored
+                            fit; we recommend selecting one size larger for enhanced comfort.</li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                    <label class="flex items-center gap-2 text-sm text-gray-700 cursor-pointer">
+                        <input type="checkbox" id="gamertag-check" class="w-4 h-4 cursor-pointer"
+                            onchange="toggleGamertag()">
+                        <span class="font-medium">Өмсгөл дээр нэрээ бичүүлэх</span>
+                    </label>
+                    <p class="text-xs text-gray-400 ml-6">(17000 төгрөгийн нэмэгдэлтэй)</p>
+                    <input id="gamertag-input" type="text" placeholder="Өмсгөл дээрх нэр"
+                        class="mt-1 border border-gray-200 rounded-lg px-3 py-2 text-sm text-gray-700 w-full focus:outline-none focus:border-gray-400 bg-gray-50 disabled:opacity-40 transition-opacity">
+                </div>
+
+                <div class="flex gap-2 flex-wrap">
+                    <button class="size-btn active" onclick="selectSize(this)">L</button>
+                    <button class="size-btn" onclick="selectSize(this)">XL</button>
+                    <button class="size-btn" onclick="selectSize(this)">2XL</button>
+                    <button class="size-btn" onclick="selectSize(this)">3XL</button>
+                    <button class="size-btn" onclick="selectSize(this)">5XL</button>
+                </div>
+
+
+                <button
+                    class="w-full navbar-bg text-white font-semibold py-3 rounded-xl hover:opacity-90 transition-opacity text-sm tracking-wide mt-2">
+                    Захиалах
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="w-full border-t-2 border-gray-200"></div>
+    <div class="max-w-5xl mx-auto bg-white">
+        <div class="flex flex-wrap justify-center gap-8 py-10 px-6">
+            <div class="flex flex-col items-center text-center max-w-[200px]">
+                <img src="./assets/footer-icon1.png" alt="" class="w-20 h-auto mb-3">
+                <h6 class="font-bold text-gray-800 text-sm mb-1">Захиалга хүргэх</h6>
+                <p class="text-gray-500 text-xs leading-relaxed">Таны захиалга баталгаажсаны дараа бид 3-5 хоногийн
+                    дотор хүргэнэ.</p>
+            </div>
+            <div class="flex flex-col items-center text-center max-w-[200px]">
+                <img src="./assets/footer-icon2.png" alt="" class="w-20 h-auto mb-3">
+                <h6 class="font-bold text-gray-800 text-sm mb-1">Төлбөрийн нөхцөл</h6>
+                <p class="text-gray-500 text-xs leading-relaxed">Төлбөрийг бүрэн шижлүүлснээр захиалга баталгаажна. Та
+                    гүйлгээний утга дээр захиалгын код, утасны дугаараа бичээрэй.</p>
+            </div>
+            <div class="flex flex-col items-center text-center max-w-[200px]">
+                <img src="./assets/footer-icon3.png" alt="" class="w-20 h-auto mb-3">
+                <h6 class="font-bold text-gray-800 text-sm mb-1">Хүргэлтийн нөхцөл</h6>
+                <p class="text-gray-500 text-xs leading-relaxed">3 ба түүнээс дээш бүтээгдэхүүнд хүргэлт ҮНЭГҮЙ. Бусад
+                    тохиолдолд хүргэлтийн төлбөр 6000₮</p>
+            </div>
+        </div>
+    </div>
+    <div class="w-full border-b-2 border-gray-200"></div>
+
+
+    <div class="max-w-5xl mx-auto bg-white text-center py-6 text-sm text-gray-500">
+        <p class="mb-1">Утас: 72444181</p>
+        <p>&#169; 2022-2025 Дэлгүүрийн программыг <a href="https://kom.mn"
+                class="text-gray-700 font-semibold underline">ком.mn</a></p>
+    </div>
+
+    <script src="./script.js">
+
+    </script>
+
+</body>
+
+</html>
